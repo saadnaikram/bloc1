@@ -4,7 +4,7 @@ quantite=int(input("Quantite:"))
 remise=float(input("Remise en %:"))
 total=prix*quantite
 r=total*remise/100
-print(quantite*article)
-print("Total:",total)
-print("Remise:",r)
-print("A payer:",total-r)
+print(f"{quantite} * {article}")
+print(f"Total: {total}")
+print(f"Remise: {r}")
+print(f"A payer: {total-r}")
